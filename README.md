@@ -1,1 +1,90 @@
-# OverlayExpedition-Release
+# Overlay Expedition (Path of Exile 2)
+
+Overlay para Windows que ajuda na Expedition e marca no mapa o que ainda falta fazer. Ele desenha por cima do jogo, em português.
+
+## [⬇️ Baixar a versão mais nova (.zip)](https://github.com/Dellinghausen/OverlayExpedition-Release/releases/latest/download/OverlayExpedition.zip)
+
+Baixe só o `.zip`. Os outros arquivos da release (`.exe` e `manifest.json`) são usados pelo botão de atualizar, e os "Source code" do GitHub não são o programa.
+
+> [!WARNING]
+> O overlay **lê a memória do jogo**. Ele só lê: não escreve, não clica e não aperta teclas por você.
+> Mesmo assim, ferramentas desse tipo vão contra as regras da GGG e **podem causar ban da conta**. Use só se aceitar esse risco.
+
+## O que ele faz
+
+| Função | O que mostra |
+|---|---|
+| Grand Expedition | Planeja a rota das bombas buscando o máximo de runas diferentes até o maior Remnant, mostra onde colocar cada uma e quando vale rolar um Remnant |
+| Expedition em mapa | Qual prêmio pegar em cada Remnant, ou se vale rolar |
+| Beacon do Templo | Onde está o Templo de Atziri, até você concluir |
+| Mecânica da liga | Onde estão os mantimentos que faltam |
+| Ritual | Os altares que faltam e o tributo que sobrou |
+| Alerta de tributo | Aviso na tela se você sair do mapa sem gastar o tributo |
+| Cristais do Templo | Quantos cristais você tem |
+| Aviso de versão nova | Avisa no hideout quando sair atualização |
+
+Cada função pode ser ligada ou desligada no menu:
+
+<img src="menu.png" alt="Menu de opções do overlay" width="420">
+
+## Precisa de
+
+- Windows 10 ou 11 de 64 bits.
+- Path of Exile 2 **com o jogo em inglês**, na versão **1.0.x**. Do 1.1 em diante ele não abre: espere uma versão nova.
+- Testado só na versão da Steam, em tela ultrawide 3440x1440. Outras resoluções foram pouco testadas.
+
+## Instalar
+
+1. Baixe o `.zip` pelo link acima.
+2. Extraia **tudo** para uma pasta sua, como a Área de Trabalho. Não rode de dentro do `.zip` nem coloque em "Arquivos de Programas".
+3. Abra o jogo e entre com o personagem em uma zona.
+4. Abra `OverlayExpedition.exe`. Na primeira vez demora alguns segundos.
+
+O programa não tem assinatura digital, então o Windows (SmartScreen) ou o antivírus podem alertar ou bloquear. No SmartScreen, o caminho é **Mais informações > Executar assim mesmo**. Se não confiar em quem enviou, não abra.
+
+## Usar
+
+| Tecla | Ação |
+|---|---|
+| `F6` | Recalcula a rota |
+| `F7` | Esconde ou mostra o overlay |
+| `F8` | Abre o menu de opções |
+
+- **Para sair:** clique no ícone perto do relógio e em **Sair do Overlay Expedition**. Ele também fecha junto com o jogo.
+- **A rota não muda sozinha:** se algo mudar, o overlay avisa o motivo e espera você apertar `F6`.
+- **Menus do jogo:** o overlay sai da frente do inventário, do Atlas e da janela do Ritual.
+- **Valores:** no menu você define a partir de quantos divines um prêmio passa na frente das runas (padrão 1) e abaixo de quanto vale rolar (padrão 0,5).
+
+## Atualizar
+
+Quando sair uma versão nova, aparece **Versão nova do overlay** no alto da tela, no hideout. Nada muda sozinho:
+
+1. Aperte `F8`.
+2. Clique em **Atualizar agora**.
+
+Ele baixa daqui do GitHub, confere o arquivo, troca e reabre. Suas opções continuam. Para não receber o aviso, desligue **Aviso de versão nova** no menu.
+
+## Internet e arquivos
+
+- Os preços vêm do [poe.ninja](https://poe.ninja), ao abrir e a cada 30 minutos.
+- Com o aviso de versão ligado, ele consulta este repositório nos mesmos horários.
+- Nenhum dado seu é enviado.
+- A pasta `dados`, ao lado do programa, guarda suas opções e o registro (`overlay.log`).
+
+## Deu problema?
+
+| O que aconteceu | O que fazer |
+|---|---|
+| "O Path of Exile 2 não está aberto" | Abra o jogo antes do overlay |
+| "Não achei o estado do jogo" | Entre numa zona com o personagem e abra de novo |
+| "O overlay já está ligado" | Feche pelo ícone perto do relógio |
+| Outro erro | Envie o arquivo `dados\overlay.log` para quem te passou o overlay |
+
+## Créditos
+
+- Leitura do jogo: POE2Radar (MIT).
+- Visual do menu inspirado no [Guia do Exilado](https://github.com/zahduk/guia-do-exilado) (MIT).
+- Fontes: Cinzel (OFL) e Fontin, de exljbris.
+- Licenças na pasta `licencas` do `.zip`.
+
+Projeto de fã, sem vínculo com a Grinding Gear Games.
