@@ -52,7 +52,7 @@ O programa não tem assinatura digital, então o Windows (SmartScreen) ou o anti
 
 - **Para sair:** clique no ícone perto do relógio e em **Sair do Overlay Expedition**. Ele também fecha junto com o jogo.
 - **A rota não muda sozinha:** se algo mudar, o overlay avisa o motivo e espera você apertar `F6`.
-- **Menus do jogo:** o overlay sai da frente do inventário, do Atlas e da janela do Ritual.
+- **Menus do jogo:** o overlay sai da frente do inventário, do Atlas e da janela do Ritual. Com o **Temple Console** aberto, o painel lateral some e fica só a faixa no alto.
 - **Valores:** no menu você define a partir de quantos divines um prêmio passa na frente das runas (padrão 1) e abaixo de quanto vale rolar (padrão 0,5).
 
 ## Atualizar
