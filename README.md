@@ -47,12 +47,13 @@ O programa não tem assinatura digital, então o Windows (SmartScreen) ou o anti
 | Tecla | Ação |
 |---|---|
 | `F6` | Recalcula a rota |
-| `F7` | Esconde ou mostra o overlay |
+| `F7` | Esconde em etapas: painel, depois marcadores, depois tudo; o 4º toque volta. No menu dá para deixar só esconde/mostra |
 | `F8` | Abre o menu de opções |
 
 - **Para sair:** clique no ícone perto do relógio e em **Sair do Overlay Expedition**. Ele também fecha junto com o jogo.
 - **A rota não muda sozinha:** se algo mudar, o overlay avisa o motivo e espera você apertar `F6`.
-- **Menus do jogo:** o overlay sai da frente do inventário, do Atlas e da janela do Ritual. Com o **Temple Console** aberto, o painel lateral some e fica só a faixa no alto.
+- **Menus do jogo:** o overlay sai da frente do inventário, do Atlas e da janela do Ritual. Dentro do Templo e com o **Temple Console** aberto, o painel lateral some e fica só a faixa no alto.
+- **Painel à esquerda:** desligue **Painel nas quests** no menu. Ele fica no canto de baixo, sem fundo, sem cobrir a vida.
 - **Valores:** no menu você define a partir de quantos divines um prêmio passa na frente das runas (padrão 1) e abaixo de quanto vale rolar (padrão 0,5).
 
 ## Atualizar
