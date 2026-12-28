@@ -18,8 +18,9 @@ Baixe só o `.zip`. Os outros arquivos da release (`.exe` e `manifest.json`) sã
 | Expedition em mapa | Qual prêmio pegar em cada Remnant, ou se vale rolar |
 | Beacon do Templo | Onde está o Templo de Atziri, até você concluir |
 | Mecânica da liga | Onde estão os mantimentos que faltam |
-| Ritual | Os altares que faltam e o tributo que sobrou |
+| Ritual | Os altares que faltam e o tributo que sobrou; os já feitos ficam com uma marca discreta enquanto houver tributo |
 | Alerta de tributo | Aviso na tela se você sair do mapa sem gastar o tributo |
+| Abyss, Breach e Summoning Circle | Onde estão, no mapa aberto |
 | Cristais do Templo | Quantos cristais você tem |
 | Alvos no Atlas | Hideouts com recompensa, bosses, mapas especiais, únicos e mantimentos, com uma lista do que já dá para rodar |
 | Tropas no Atlas | Postos com Seraph of Blind Devotion ou Execratus Poleaxe |
@@ -28,9 +29,9 @@ Baixe só o `.zip`. Os outros arquivos da release (`.exe` e `manifest.json`) sã
 | Ganho por hora | Quantos divines você está pegando por hora |
 | Aviso de versão nova | Avisa no hideout quando sair atualização |
 
-Cada função pode ser ligada ou desligada no menu:
+Cada função pode ser ligada ou desligada no menu, separado em quatro abas:
 
-<img src="menu.png" alt="Menu de opções do overlay" width="420">
+<img src="menu.png" alt="As quatro abas do menu de opções do overlay" width="840">
 
 ## Precisa de
 
@@ -59,6 +60,7 @@ O programa não tem assinatura digital, então o Windows (SmartScreen) ou o anti
 - **A rota não muda sozinha:** se algo mudar, o overlay avisa o motivo e espera você apertar `F6`.
 - **Menus do jogo:** o overlay sai da frente do inventário e da janela do Ritual. No Atlas, ele mostra os alvos, os barcos e o mini mapa. Dentro do Templo e com o **Temple Console** aberto, o painel lateral some e fica só a faixa no alto.
 - **Painel à esquerda:** desligue **Painel nas quests** no menu. Ele fica no canto de baixo, sem fundo, sem cobrir a vida.
+- **Fundo do painel:** em **Geral > Escuridão do fundo** você deixa o fundo mais claro ou mais escuro.
 - **Mini mapa:** o jogo carrega o Atlas aos pedaços, então ele vai se completando conforme você arrasta e fica salvo.
 - **Ganho por hora:** é o valor bruto (não desconta gastos) e não conta itens raros, mágicos, waystones nem tablets. O botão **Zerar** fica no menu.
 - **Valores:** no menu você define a partir de quantos divines um prêmio passa na frente das runas (padrão 1) e abaixo de quanto vale rolar (padrão 0,5).
