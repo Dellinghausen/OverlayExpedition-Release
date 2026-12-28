@@ -1,6 +1,6 @@
 # Overlay Expedition (Path of Exile 2)
 
-Overlay para Windows que ajuda na Expedition e marca no mapa o que ainda falta fazer. Ele desenha por cima do jogo, em português.
+Overlay para Windows que ajuda na Expedition, marca no mapa o que ainda falta fazer e destaca no Atlas o que vale a pena. Ele desenha por cima do jogo, em português.
 
 ## [⬇️ Baixar a versão mais nova (.zip)](https://github.com/Dellinghausen/OverlayExpedition-Release/releases/latest/download/OverlayExpedition.zip)
 
@@ -21,6 +21,11 @@ Baixe só o `.zip`. Os outros arquivos da release (`.exe` e `manifest.json`) sã
 | Ritual | Os altares que faltam e o tributo que sobrou |
 | Alerta de tributo | Aviso na tela se você sair do mapa sem gastar o tributo |
 | Cristais do Templo | Quantos cristais você tem |
+| Alvos no Atlas | Hideouts com recompensa, bosses, mapas especiais, únicos e mantimentos, com uma lista do que já dá para rodar |
+| Tropas no Atlas | Postos com Seraph of Blind Devotion ou Execratus Poleaxe |
+| Barcos no Atlas | O que tem na ilha de cada rumor, embaixo de cada barco |
+| Mini mapa do Atlas | Os mapas que você já viu e onde está olhando. Só mostra, não clica |
+| Ganho por hora | Quantos divines você está pegando por hora |
 | Aviso de versão nova | Avisa no hideout quando sair atualização |
 
 Cada função pode ser ligada ou desligada no menu:
@@ -52,8 +57,10 @@ O programa não tem assinatura digital, então o Windows (SmartScreen) ou o anti
 
 - **Para sair:** clique no ícone perto do relógio e em **Sair do Overlay Expedition**. Ele também fecha junto com o jogo.
 - **A rota não muda sozinha:** se algo mudar, o overlay avisa o motivo e espera você apertar `F6`.
-- **Menus do jogo:** o overlay sai da frente do inventário, do Atlas e da janela do Ritual. Dentro do Templo e com o **Temple Console** aberto, o painel lateral some e fica só a faixa no alto.
+- **Menus do jogo:** o overlay sai da frente do inventário e da janela do Ritual. No Atlas, ele mostra os alvos, os barcos e o mini mapa. Dentro do Templo e com o **Temple Console** aberto, o painel lateral some e fica só a faixa no alto.
 - **Painel à esquerda:** desligue **Painel nas quests** no menu. Ele fica no canto de baixo, sem fundo, sem cobrir a vida.
+- **Mini mapa:** o jogo carrega o Atlas aos pedaços, então ele vai se completando conforme você arrasta e fica salvo.
+- **Ganho por hora:** é o valor bruto (não desconta gastos) e não conta itens raros, mágicos, waystones nem tablets. O botão **Zerar** fica no menu.
 - **Valores:** no menu você define a partir de quantos divines um prêmio passa na frente das runas (padrão 1) e abaixo de quanto vale rolar (padrão 0,5).
 
 ## Atualizar
@@ -70,7 +77,7 @@ Ele baixa daqui do GitHub, confere o arquivo, troca e reabre. Suas opções cont
 - Os preços vêm do [poe.ninja](https://poe.ninja), ao abrir e a cada 30 minutos.
 - Com o aviso de versão ligado, ele consulta este repositório nos mesmos horários.
 - Nenhum dado seu é enviado.
-- A pasta `dados`, ao lado do programa, guarda suas opções e o registro (`overlay.log`).
+- A pasta `dados`, ao lado do programa, guarda suas opções, o mini mapa, o ganho por hora e o registro (`overlay.log`).
 
 ## Deu problema?
 
