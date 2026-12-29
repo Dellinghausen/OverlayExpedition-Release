@@ -20,7 +20,8 @@ Baixe só o `.zip`. Os outros arquivos da release (`.exe` e `manifest.json`) sã
 | Mecânica da liga | Onde estão os mantimentos que faltam |
 | Ritual | Os altares que faltam e o tributo que sobrou; os já feitos ficam com uma marca discreta enquanto houver tributo |
 | Alerta de tributo | Aviso na tela se você sair do mapa sem gastar o tributo |
-| Abyss, Breach e Summoning Circle | Onde estão, no mapa aberto |
+| Abyss, Breach e Summoning Circle | Onde estão, no mapa aberto. No Summoning Circle, também a runa de uso extra, quando você chega perto |
+| Boss do mapa | A arena ou o boss, enquanto ele estiver vivo. Em alguns mapas, só aparece de perto |
 | Cristais do Templo | Quantos cristais você tem |
 | Alvos no Atlas | Hideouts com recompensa, bosses, mapas especiais, únicos e mantimentos, com uma lista do que já dá para rodar |
 | Tropas no Atlas | Postos com Seraph of Blind Devotion ou Execratus Poleaxe |
