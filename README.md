@@ -21,12 +21,13 @@ Baixe só o `.zip`. Os outros arquivos da release (`.exe` e `manifest.json`) sã
 | Ritual | Os altares que faltam e o tributo que sobrou; os já feitos ficam com uma marca discreta enquanto houver tributo |
 | Alerta de tributo | Aviso na tela se você sair do mapa sem gastar o tributo |
 | Abyss, Breach e Summoning Circle | Onde estão, no mapa aberto. No Summoning Circle, também a runa de uso extra, quando você chega perto |
-| Boss do mapa | A arena ou o boss, enquanto ele estiver vivo. Em alguns mapas, só aparece de perto |
+| Boss do mapa | A arena ou o boss, enquanto ele estiver vivo. Em alguns mapas, a marca fica um pouco ao lado do local da luta ou só aparece de perto |
+| Espelhos do Delirium | O espelho que você passou perto e não pegou, no mapa aberto |
 | Cristais do Templo | Quantos cristais você tem |
 | Alvos no Atlas | Hideouts com recompensa, bosses, mapas especiais, únicos e mantimentos, com uma lista do que já dá para rodar |
 | Tropas no Atlas | Postos com Seraph of Blind Devotion ou Execratus Poleaxe |
 | Barcos no Atlas | O que tem na ilha de cada rumor, embaixo de cada barco |
-| Mini mapa do Atlas | Os mapas que você já viu e onde está olhando. Só mostra, não clica |
+| Mini mapa do Atlas | Os mapas que você já viu e onde está olhando. Só mostra o mapa; dá para arrastar pelo título e mudar de lugar |
 | Ganho por hora | Quantos divines você está pegando por hora |
 | Valor do baú | Com uma aba de moedas ou runas aberta: os 5 montes que mais valem e o total da aba |
 | Aviso de versão nova | Avisa no hideout quando sair atualização |
@@ -63,7 +64,7 @@ O programa não tem assinatura digital, então o Windows (SmartScreen) ou o anti
 - **Menus do jogo:** o overlay sai da frente do inventário e da janela do Ritual. No Atlas, ele mostra os alvos, os barcos e o mini mapa. Dentro do Templo e com o **Temple Console** aberto, o painel lateral some e fica só a faixa no alto.
 - **Painel à esquerda:** desligue **Painel nas quests** no menu. Ele fica no canto de baixo, sem fundo, sem cobrir a vida.
 - **Fundo do painel:** em **Geral > Escuridão do fundo** você deixa o fundo mais claro ou mais escuro.
-- **Mini mapa:** o jogo carrega o Atlas aos pedaços, então ele vai se completando conforme você arrasta e fica salvo.
+- **Mini mapa:** o jogo carrega o Atlas aos pedaços, então ele vai se completando conforme você arrasta e fica salvo. Para mudar o mini mapa de lugar, arraste pelo título; o botão **Padrão** no menu volta ao lugar original.
 - **Ganho por hora:** é o valor bruto (não desconta gastos) e não conta itens raros, mágicos, waystones nem tablets. O botão **Zerar** fica no menu.
 - **Valores:** no menu você define a partir de quantos divines um prêmio passa na frente das runas (padrão 1) e abaixo de quanto vale rolar (padrão 0,5).
 
