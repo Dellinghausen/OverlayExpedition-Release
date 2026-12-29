@@ -27,6 +27,7 @@ Baixe só o `.zip`. Os outros arquivos da release (`.exe` e `manifest.json`) sã
 | Barcos no Atlas | O que tem na ilha de cada rumor, embaixo de cada barco |
 | Mini mapa do Atlas | Os mapas que você já viu e onde está olhando. Só mostra, não clica |
 | Ganho por hora | Quantos divines você está pegando por hora |
+| Valor do baú | Com uma aba de moedas ou runas aberta: os 5 montes que mais valem e o total da aba |
 | Aviso de versão nova | Avisa no hideout quando sair atualização |
 
 Cada função pode ser ligada ou desligada no menu, separado em quatro abas:
