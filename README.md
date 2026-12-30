@@ -20,6 +20,7 @@ Baixe só o `.zip`. Os outros arquivos da release (`.exe` e `manifest.json`) sã
 | Mecânica da liga | Onde estão os mantimentos que faltam |
 | Ritual | Os altares que faltam e o tributo que sobrou; os já feitos ficam com uma marca discreta enquanto houver tributo |
 | Alerta de tributo | Aviso na tela se você sair do mapa sem gastar o tributo |
+| Defer do Ritual | Selo nas ofertas que valem 1 divine ou mais (ajustável): adiar de novo, guardada ou nova, com legenda ao lado da janela |
 | Abyss, Breach e Summoning Circle | Onde estão, no mapa aberto. No Summoning Circle, também a runa de uso extra, quando você chega perto |
 | Boss do mapa | A arena ou o boss, enquanto ele estiver vivo. Em alguns mapas, a marca fica um pouco ao lado do local da luta ou só aparece de perto |
 | Espelhos do Delirium | O espelho que você passou perto e não pegou, no mapa aberto |
